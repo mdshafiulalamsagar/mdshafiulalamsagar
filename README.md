@@ -9,7 +9,7 @@
   <a href="https://linkedin.com/in/mdshafiulalamsagar">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
-  <a href="mailto:m.shafiualamsagar@gmail.com">
+  <a href="mailto:m.shafiulalamsagar@gmail.com">
     <img src="https://img.shields.io/badge/Email-1A1815?style=for-the-badge&logo=gmail&logoColor=E0A282" alt="Email">
   </a>
 </p>
@@ -30,35 +30,29 @@ $ cat ./principles.txt
 
 ---
 
-### System Architecture
+### How I Build & Ship Systems
 
 ```mermaid
-flowchart LR
-    subgraph Client["Client Layer"]
-        A["Web App / Dashboard"]
-    end
+flowchart TD
+    P["Business / Product Problem"] --> S["Discovery & Fixed-Scope Plan"]
 
-    subgraph Edge["Edge & Automation"]
-        B["Cloudflare / CDN"]
-        C["Automation Scripts"]
-    end
+    S --> FE["Frontend<br/>HTML / CSS / JS / React"]
+    S --> BE["Backend & APIs<br/>Python / Node.js"]
+    S --> AU["Automation<br/>Scripts / Webhooks / Pipelines"]
 
-    subgraph Core["Core Services"]
-        D["API Layer"]
-        E["Auth & Access"]
-    end
+    FE --> SEC["Security & Hardening<br/>Auth / OWASP / Input Validation"]
+    BE --> SEC
+    AU --> SEC
 
-    subgraph Data["Data & Infrastructure"]
-        F[("PostgreSQL")]
-        G["Docker Containers"]
-    end
+    BE --> DB[("PostgreSQL / Data Layer")]
+    BE --> DK["Dockerized Deployment"]
+    AU --> DK
 
-    A --> B
-    B --> D
-    C --> D
-    D --> E
-    D --> F
-    D --> G
+    DK --> EDGE["Cloudflare Pages / CDN + HTTPS"]
+    SEC --> EDGE
+    DB --> EDGE
+
+    EDGE --> OUT["Measurable Outcome<br/>Time Saved · Cost Cut · Risk Closed"]
 ```
 
 ---
@@ -75,7 +69,7 @@ flowchart LR
 
 <p align="center">
   <img height="160" src="https://github-readme-stats.vercel.app/api?username=mdshafiulalamsagar&show_icons=true&theme=dark&bg_color=1A1815&title_color=E0A282&text_color=F6F3EC&icon_color=E0A282&hide_border=true&count_private=true" alt="GitHub Stats" />
-  <img height="160" src="https://github-readme-streak-stats.herokuapp.com/?user=mdshafiulalamsagar&theme=dark&background=1A1815&border=1A1815&stroke=E0A282&ring=E0A282&fire=E0A282&currStreakLabel=F6F3EC&sideLabels=F6F3EC&dates=F6F3EC" alt="GitHub Streak" />
+  <img height="160" src="https://streak-stats.demolab.com?user=mdshafiulalamsagar&theme=dark&background=1A1815&border=1A1815&stroke=E0A282&ring=E0A282&fire=E0A282&currStreakLabel=F6F3EC&sideLabels=F6F3EC&dates=F6F3EC" alt="GitHub Streak" />
 </p>
 
 ---
