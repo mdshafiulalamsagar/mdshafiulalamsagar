@@ -1,22 +1,93 @@
-# 💫 About Me:
-Hi there, I'm Sagar<br><br>Backend Developer | Golang Enthusiast | System Design Learner<br><br>I love building things from scratch to understand how they work under the hood. Currently, I am exploring the depths of backend engineering and database systems.<br><br>    I’m currently working on goredis - an in-memory key-value database built from scratch in Go.<br>    I’m currently learning Advanced Go Concurrency and Distributed Systems.<br>    Ask me about Go, Backend Architecture, or Databases.
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=28&pause=1000&color=E0A282&center=true&vCenter=true&width=800&lines=Full-Stack+Engineering+%7C+Automation+%7C+Security;Building+systems+that+pay+for+themselves;Design.+Ship.+Measure." alt="Typing SVG" />
+</div>
 
-
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/mdshafiulalamsagar) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:m.shafiulalamsagar@gmail.com) 
-
-# 💻 Tech Stack:
-![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Gunicorn](https://img.shields.io/badge/gunicorn-%298729.svg?style=for-the-badge&logo=gunicorn&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![FFmpeg](https://shields.io/badge/FFmpeg-%23171717.svg?logo=ffmpeg&style=for-the-badge&labelColor=171717&logoColor=5cb85c)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=mdshafiulalamsagar&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=mdshafiulalamsagar&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=mdshafiulalamsagar&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=mdshafiulalamsagar&limit=5&theme=dark&combine_all_yearly_contributions=true)
+<p align="center">
+  <a href="https://mdshafiulalamsagar.pages.dev">
+    <img src="https://img.shields.io/badge/Portfolio-1A1815?style=for-the-badge&logo=vercel&logoColor=E0A282" alt="Portfolio">
+  </a>
+  <a href="https://linkedin.com/in/your-linkedin">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+  <a href="mailto:your@email.com">
+    <img src="https://img.shields.io/badge/Email-1A1815?style=for-the-badge&logo=gmail&logoColor=E0A282" alt="Email">
+  </a>
+</p>
 
 ---
-[![](https://komarev.com/ghpvc/?username=mdshafiulalamsagar&icon=0&color=0)](https://visitcount.itsvg.in)
+
+### Engineering Philosophy
+
+I don't just write code — I design systems that reduce operational cost, automate repetitive work, and close security gaps. Every project starts with a measurable outcome, not a feature list.
+
+```text
+$ cat ./principles.txt
+> Ship in weeks, not quarters.
+> Automate anything done more than twice.
+> Security is a requirement, not an afterthought.
+> Hand over clean code, documentation, and ownership.
+```
+
+---
+
+### System Architecture
+
+```mermaid
+flowchart LR
+    subgraph Client["Client Layer"]
+        A["Web App / Dashboard"]
+    end
+
+    subgraph Edge["Edge & Automation"]
+        B["Cloudflare / CDN"]
+        C["Automation Scripts"]
+    end
+
+    subgraph Core["Core Services"]
+        D["API Layer"]
+        E["Auth & Access"]
+    end
+
+    subgraph Data["Data & Infrastructure"]
+        F[("PostgreSQL")]
+        G["Docker Containers"]
+    end
+
+    A --> B
+    B --> D
+    C --> D
+    D --> E
+    D --> F
+    D --> G
+```
+
+---
+
+### Stack & Tooling
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,django,fastapi,nodejs,react,postgres,docker,linux,bash,git,nginx,cloudflare&theme=dark" />
+</p>
+
+---
+
+### GitHub Activity
+
+<p align="center">
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=mdshafiulalamsagar&show_icons=true&theme=dark&bg_color=1A1815&title_color=E0A282&text_color=F6F3EC&icon_color=E0A282&hide_border=true&count_private=true" alt="GitHub Stats" />
+  <img height="160" src="https://github-readme-streak-stats.herokuapp.com/?user=mdshafiulalamsagar&theme=dark&background=1A1815&border=1A1815&stroke=E0A282&ring=E0A282&fire=E0A282&currStreakLabel=F6F3EC&sideLabels=F6F3EC&dates=F6F3EC" alt="GitHub Streak" />
+</p>
+
+---
+
+### Currently Building
+
+- **Automation Pipelines** — Python + APIs + Docker
+- **Security Hardening** — OWASP, monitoring, incident readiness
+- **Full-Stack Products** — React + Node / Python, shipped end-to-end
+
+> *"The best code is the code you don't have to maintain — because it works, it's documented, and it's owned by the business."*
+
+<p align="center">
+  <a href="https://mdshafiulalamsagar.pages.dev">mdshafiulalamsagar.pages.dev</a>
+</p>
