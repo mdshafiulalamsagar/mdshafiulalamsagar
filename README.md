@@ -6,10 +6,10 @@
   <a href="https://mdshafiulalamsagar.pages.dev">
     <img src="https://img.shields.io/badge/Portfolio-1A1815?style=for-the-badge&logo=vercel&logoColor=E0A282" alt="Portfolio">
   </a>
-  <a href="https://linkedin.com/in/your-linkedin">
+  <a href="https://linkedin.com/in/mdshafiulalamsagar">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
-  <a href="mailto:your@email.com">
+  <a href="mailto:m.shafiualamsagar@gmail.com">
     <img src="https://img.shields.io/badge/Email-1A1815?style=for-the-badge&logo=gmail&logoColor=E0A282" alt="Email">
   </a>
 </p>
